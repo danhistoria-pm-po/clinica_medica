@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Vitalis | Medicina Integrada e Especialidades (Modelo Prisma Digital)</title>
+  <meta name="description" content="Atendimento médico humanizado, exames e consultas com especialistas. Agende sua consulta pelo WhatsApp de forma rápida e sem filas." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Lora"', 'serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f7f7',
+              100: '#d9eceb',
+              200: '#b6d9d7',
+              500: '#1f7a78',
+              600: '#166160',
+              700: '#124e4d',
+              900: '#0b2f2f',
+            },
+            sand: {
+              50: '#faf9f6',
+              100: '#f3f1eb',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-sand-50 text-slate-800 font-sans antialiased selection:bg-brand-100 selection:text-brand-900">
+
+  <!-- Barra Superior de Aviso (Demonstração Prisma Digital) -->
+  <div class="bg-brand-900 text-white text-xs py-2 px-4 text-center">
+    <span class="opacity-90">Página modelo demonstrativa desenvolvida pela</span>
+    <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-brand-200 ml-1">
+      Prisma Digital
+    </a>
+    <span class="hidden sm:inline opacity-75"> • Personalizável com a identidade e os dados da sua clínica</span>
+  </div>
+
+  <!-- Cabeçalho / Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-serif font-bold text-lg shadow-sm">
+          V
+        </div>
+        <div>
+          <span class="font-serif font-bold text-lg text-slate-900 block leading-none">Clínica Vitalis</span>
+          <span class="text-[11px] text-slate-500 tracking-wide uppercase">Medicina Integrada</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#especialidades" class="hover:text-brand-600 transition">Especialidades</a>
+        <a href="#diferenciais" class="hover:text-brand-600 transition">Estrutura</a>
+        <a href="#corpo-clinico" class="hover:text-brand-600 transition">Corpo Clínico</a>
+        <a href="#convenios" class="hover:text-brand-600 transition">Convênios</a>
+        <a href="#faq" class="hover:text-brand-600 transition">Dúvidas</a>
+      </nav>
+
+      <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vitalis."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-sm transition">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-brand-50 to-sand-50 pt-10 pb-16 md:pt-16 md:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-brand-200 text-brand-700 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          Atendimento Particular e Convênios • Segunda a Sábado
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
+          Cuidado médico completo, sem pressa e com diagnóstico preciso.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+          Reunimos especialidades médicas, exames laboratoriais e acompanhamento preventivo em um ambiente acolhedor no centro da cidade. Agende seu horário diretamente pelo WhatsApp em menos de 2 minutos.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+          <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vitalis."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-4 rounded-xl shadow-md hover:shadow-lg transition text-base">
+            <span>Agendar pelo WhatsApp</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </a>
+          <a href="#especialidades"
+             class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 font-semibold px-6 py-4 rounded-xl transition text-base">
+            Ver Especialidades
+          </a>
+        </div>
+
+        <!-- Provas de Confiança -->
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200/80 max-w-lg">
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-brand-700">+12</p>
+            <p class="text-xs text-slate-500">Especialidades médicas</p>
+          </div>
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-brand-700">4.9 ★</p>
+            <p class="text-xs text-slate-500">Avaliação dos pacientes</p>
+          </div>
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-brand-700">No local</p>
+            <p class="text-xs text-slate-500">Coleta e eletrocardiograma</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagem Principal do Hero -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-slate-200 aspect-[4/3]">
+          <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80"
+               alt="Recepção iluminada e moderna da Clínica Vitalis"
+               class="w-full h-full object-cover" />
+          <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur p-3.5 rounded-xl shadow-sm border border-slate-100 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center shrink-0 font-bold">
+              ✓
+            </div>
+            <div class="text-xs">
+              <p class="font-bold text-slate-900">Retorno médico incluso em até 30 dias</p>
+              <p class="text-slate-500">Para avaliação de exames solicitados na consulta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção de Especialidades -->
+  <section id="especialidades" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <span class="text-brand-600 font-semibold text-xs uppercase tracking-wider">Atendimento Especializado</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          Especialidades médicas para cuidar de toda a família
+        </h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Escolha a especialidade desejada para verificar horários disponíveis diretamente com nossa equipe de atendimento.
+        </p>
+      </div>
+
+      <div id="grid-especialidades" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards preenchidos via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Estrutura e Diferenciais -->
+  <section id="diferenciais" class="py-16 md:py-20 bg-sand-50 border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-white aspect-[4/3] bg-slate-200">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80"
+               alt="Consultório médico equipado e higienizado"
+               class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <div>
+          <span class="text-brand-600 font-semibold text-xs uppercase tracking-wider">Por que escolher a Vitalis</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+            Tecnologia diagnóstica e pontualidade no atendimento
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div class="bg-white p-5 rounded-xl border border-slate-200/80 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-base mb-1">Consultas sem pressa</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Tempo reservado para ouvir seu histórico completo, tirar dúvidas e explicar cada etapa do tratamento.</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl border border-slate-200/80 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-base mb-1">Exames na própria clínica</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Coleta laboratorial, ultrassonografia e eletrocardiograma no mesmo endereço, evitando deslocamentos.</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl border border-slate-200/80 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-base mb-1">Prontuário digital integrado</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Receitas digitais válidas em todo o Brasil e histórico clínico seguro conforme a LGPD.</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl border border-slate-200/80 shadow-sm">
+            <h3 class="font-bold text-slate-900 text-base mb-1">Acessibilidade e estacionamento</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Consultórios térreos, climatizados e convênio com estacionamento a 50 metros da recepção.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Corpo Clínico / Direção Técnica -->
+  <section id="corpo-clinico" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="bg-brand-50 border border-brand-200/70 rounded-2xl p-6 sm:p-10 grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-4">
+          <div class="rounded-xl overflow-hidden shadow-md aspect-square bg-slate-200 max-w-xs mx-auto">
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80"
+                 alt="Retrato ilustrativo de médico especialista"
+                 class="w-full h-full object-cover" />
+          </div>
+        </div>
+        <div class="md:col-span-8 space-y-4">
+          <span class="inline-block bg-white text-brand-700 text-xs font-semibold px-3 py-1 rounded-full border border-brand-200">
+            Direção Técnica e Corpo Clínico
+          </span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">
+            Dr. Henrique Alencar
+          </h2>
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-700">
+            Clínica Médica e Cardiologia • CRM-SP 000.000 (Registro Ilustrativo)
+          </p>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Graduado em Medicina com residência em Clínica Médica e especialização em Cardiologia Preventiva. Coordena uma equipe multidisciplinar comprometida com a medicina baseada em evidências, prevenção cardiovascular e acompanhamento contínuo de pacientes adultos e idosos.
+          </p>
+          <div class="pt-2">
+            <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20verificar%20hor%C3%A1rios%20de%20atendimento%20com%20a%20equipe%20m%C3%A9dica."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 text-brand-700 font-bold text-sm hover:underline">
+              Consultar agenda da equipe médica →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Convênios e Formas de Atendimento -->
+  <section id="convenios" class="py-14 bg-sand-100 border-t border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="font-serif text-2xl font-bold text-slate-900">Convênios Atendidos e Particular</h2>
+      <p class="text-sm text-slate-600 mt-1 max-w-xl mx-auto">
+        Atendemos os principais planos de saúde da região, além de consultas particulares com condições facilitadas no Pix ou cartão.
+      </p>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 mt-8">
+        <div class="bg-white py-3.5 px-4 rounded-xl border border-slate-200 font-semibold text-slate-700 text-sm">Unimed</div>
+        <div class="bg-white py-3.5 px-4 rounded-xl border border-slate-200 font-semibold text-slate-700 text-sm">Bradesco Saúde</div>
+        <div class="bg-white py-3.5 px-4 rounded-xl border border-slate-200 font-semibold text-slate-700 text-sm">SulAmérica</div>
+        <div class="bg-white py-3.5 px-4 rounded-xl border border-slate-200 font-semibold text-slate-700 text-sm">Amil</div>
+        <div class="bg-white py-3.5 px-4 rounded-xl border border-slate-200 font-semibold text-slate-700 text-sm">Porto Seguro</div>
+        <div class="bg-brand-600 py-3.5 px-4 rounded-xl font-semibold text-white text-sm">Particular / Reembolso</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção FAQ (Acordeão) -->
+  <section id="faq" class="py-16 md:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-brand-600 font-semibold text-xs uppercase tracking-wider">Dúvidas Frequentes</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          Informações antes da sua consulta
+        </h2>
+      </div>
+
+      <div id="faq-container" class="space-y-3">
+        <!-- Itens preenchidos via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização e Contato -->
+  <section class="py-16 bg-brand-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold">Agende seu atendimento hoje mesmo</h2>
+        <p class="text-brand-100 text-sm sm:text-base leading-relaxed">
+          Nossa recepção responde rapidamente pelo WhatsApp para confirmar convênios, valores de consultas particulares e preparo de exames.
+        </p>
+        <ul class="space-y-2.5 text-sm text-brand-50 pt-2">
+          <li><strong>Endereço:</strong> Av. Principal, 450 – Centro, Lorena – SP</li>
+          <li><strong>Horário:</strong> Segunda a Sexta das 07h30 às 19h00 • Sábado das 08h00 às 12h00</li>
+          <li><strong>Telefone / WhatsApp:</strong> (12) 99999-9999</li>
+        </ul>
+        <div class="pt-3">
+          <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Cl%C3%ADnica%20Vitalis%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition">
+            Chamar no WhatsApp Agora
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-brand-800/70 border border-brand-700 rounded-2xl p-6 space-y-3 text-sm">
+        <p class="font-serif font-bold text-lg text-white">Quer uma página como esta para a sua clínica?</p>
+        <p class="text-brand-100 leading-relaxed">
+          Este site é um modelo demonstrativo da <strong>Prisma Digital</strong>. Entregamos sua página personalizada com domínio próprio, fotos da sua equipe, lista real de convênios, conformidade com regras de publicidade médica (CFM) e botão direto para o WhatsApp da sua recepção.
+        </p>
+        <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer"
+           class="inline-block text-emerald-300 font-semibold hover:underline pt-1">
+          Conhecer planos na Prisma Digital →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="bg-slate-950 text-slate-400 text-xs py-8 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 Clínica Vitalis (Página Modelo Demonstrativa). Todos os direitos reservados.</p>
+      <p>
+        Desenvolvido por
+        <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="text-white font-semibold hover:underline">
+          Prisma Digital
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Agendar pelo WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-emerald-600 hover:bg-emerald-700 text-white p-4 rounded-full shadow-lg hover:scale-105 transition flex items-center gap-2">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline text-sm font-semibold pr-1">Agendar</span>
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = "5512999999999";
+
+    const especialidades = [
+      {
+        titulo: "Clínica Médica e Check-up",
+        descricao: "Avaliação preventiva global, controle de hipertensão, diabetes, colesterol e emissão de atestados admissionais ou esportivos.",
+        tag: "Consultas no dia"
+      },
+      {
+        titulo: "Cardiologia",
+        descricao: "Prevenção e tratamento de doenças cardiovasculares, risco cirúrgico, eletrocardiograma e monitoramento ambulatorial.",
+        tag: "Exames no local"
+      },
+      {
+        titulo: "Ginecologia e Obstetrícia",
+        descricao: "Saúde integral da mulher, exames preventivos, planejamento reprodutivo, acompanhamento pré-natal e climatério.",
+        tag: "Atendimento humanizado"
+      },
+      {
+        titulo: "Pediatria",
+        descricao: "Puericultura, acompanhamento do crescimento e desenvolvimento infantil, orientação nutricional e vacinal.",
+        tag: "Infantil e adolescente"
+      },
+      {
+        titulo: "Ortopedia e Traumatologia",
+        descricao: "Diagnóstico e tratamento de dores articulares, coluna, lesões esportivas e reabilitação musculoesquelética.",
+        tag: "Adulto e esportivo"
+      },
+      {
+        titulo: "Dermatologia Clínica",
+        descricao: "Cuidados com a saúde da pele, cabelos e unhas, rastreamento de lesões e acompanhamento dermatológico.",
+        tag: "Prevenção e cuidado"
+      }
+    ];
+
+    const faqs = [
+      {
+        pergunta: "Como funciona o agendamento pelo WhatsApp?",
+        resposta: "Ao clicar em qualquer botão de agendamento, você fala diretamente com nossa equipe de recepção. Informamos os horários disponíveis para a especialidade escolhida e confirmamos seu convênio ou atendimento particular na hora."
+      },
+      {
+        pergunta: "A consulta dá direito a retorno para mostrar exames?",
+        resposta: "Sim. O retorno médico para avaliação dos exames solicitados na primeira consulta é garantido dentro do prazo de até 30 dias, sem custo adicional."
+      },
+      {
+        pergunta: "Posso fazer exames laboratoriais na própria clínica?",
+        resposta: "Sim. Contamos com posto de coleta parceiro dentro da clínica para exames de sangue e urina, além de eletrocardiograma e ultrassonografia com hora marcada."
+      },
+      {
+        pergunta: "Vocês emitem nota fiscal para reembolso de plano de saúde?",
+        resposta: "Sim. Para pacientes atendidos na modalidade particular, emitimos nota fiscal detalhada com todas as informações exigidas pelas operadoras para solicitação de reembolso."
+      }
+    ];
+
+    // Renderizar Especialidades
+    const gridEsp = document.getElementById("grid-especialidades");
+    especialidades.forEach(item => {
+      const msg = encodeURIComponent(`Olá! Gostaria de agendar uma consulta na especialidade de ${item.titulo}.`);
+      const card = document.createElement("div");
+      card.className = "bg-sand-50 hover:bg-white border border-slate-200/90 hover:border-brand-300 rounded-2xl p-6 flex flex-col justify-between transition shadow-sm hover:shadow-md";
+      card.innerHTML = `
+        <div>
+          <span class="inline-block text-[11px] font-semibold text-brand-700 bg-brand-100/80 px-2.5 py-1 rounded-full mb-3">
+            ${item.tag}
+          </span>
+          <h3 class="font-serif font-bold text-lg text-slate-900 mb-2">${item.titulo}</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.descricao}</p>
+        </div>
+        <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${msg}" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-between w-full text-sm font-semibold text-brand-700 hover:text-brand-900 pt-3 border-t border-slate-200/80">
+          <span>Agendar ${item.titulo.split(" ")[0]}</span>
+          <span>→</span>
+        </a>
+      `;
+      gridEsp.appendChild(card);
+    });
+
+    // Renderizar FAQ com delegação de eventos
+    const faqContainer = document.getElementById("faq-container");
+    faqs.forEach((item, idx) => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "border border-slate-200 rounded-xl overflow-hidden bg-sand-50";
+      wrapper.innerHTML = `
+        <button type="button" data-faq-toggle="${idx}"
+                class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm sm:text-base hover:bg-slate-100/70 transition">
+          <span>${item.pergunta}</span>
+          <span class="text-brand-600 font-bold text-lg shrink-0" id="faq-icon-${idx}">+</span>
+        </button>
+        <div id="faq-body-${idx}" class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3 bg-white">
+          ${item.resposta}
+        </div>
+      `;
+      faqContainer.appendChild(wrapper);
+    });
+
+    faqContainer.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-faq-toggle]");
+      if (!btn) return;
+      const idx = btn.getAttribute("data-faq-toggle");
+      const body = document.getElementById(`faq-body-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      const isHidden = body.classList.contains("hidden");
+      body.classList.toggle("hidden");
+      icon.textContent = isHidden ? "−" : "+";
+    });
+  </script>
+</body>
+</html>
